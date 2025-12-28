@@ -1,0 +1,15 @@
+D:\Programming\C#\GeneticAlgorithm-Assignment\TravellingSalesmanProblem\TravellingSalesmanProblem\bin\Debug\net9.0\TravellingSalesmanProblem.exe
+D:\Programming\C#\GeneticAlgorithm-Assignment\TravellingSalesmanProblem\TravellingSalesmanProblem\bin\Debug\net9.0\TravellingSalesmanProblem.deps.json
+D:\Programming\C#\GeneticAlgorithm-Assignment\TravellingSalesmanProblem\TravellingSalesmanProblem\bin\Debug\net9.0\TravellingSalesmanProblem.runtimeconfig.json
+D:\Programming\C#\GeneticAlgorithm-Assignment\TravellingSalesmanProblem\TravellingSalesmanProblem\bin\Debug\net9.0\TravellingSalesmanProblem.dll
+D:\Programming\C#\GeneticAlgorithm-Assignment\TravellingSalesmanProblem\TravellingSalesmanProblem\bin\Debug\net9.0\TravellingSalesmanProblem.pdb
+D:\Programming\C#\GeneticAlgorithm-Assignment\TravellingSalesmanProblem\TravellingSalesmanProblem\obj\Debug\net9.0\TravellingSalesmanProblem.GeneratedMSBuildEditorConfig.editorconfig
+D:\Programming\C#\GeneticAlgorithm-Assignment\TravellingSalesmanProblem\TravellingSalesmanProblem\obj\Debug\net9.0\TravellingSalesmanProblem.AssemblyInfoInputs.cache
+D:\Programming\C#\GeneticAlgorithm-Assignment\TravellingSalesmanProblem\TravellingSalesmanProblem\obj\Debug\net9.0\TravellingSalesmanProblem.AssemblyInfo.cs
+D:\Programming\C#\GeneticAlgorithm-Assignment\TravellingSalesmanProblem\TravellingSalesmanProblem\obj\Debug\net9.0\TravellingSalesmanProblem.csproj.CoreCompileInputs.cache
+D:\Programming\C#\GeneticAlgorithm-Assignment\TravellingSalesmanProblem\TravellingSalesmanProblem\obj\Debug\net9.0\TravellingSalesmanProblem.sourcelink.json
+D:\Programming\C#\GeneticAlgorithm-Assignment\TravellingSalesmanProblem\TravellingSalesmanProblem\obj\Debug\net9.0\TravellingSalesmanProblem.dll
+D:\Programming\C#\GeneticAlgorithm-Assignment\TravellingSalesmanProblem\TravellingSalesmanProblem\obj\Debug\net9.0\refint\TravellingSalesmanProblem.dll
+D:\Programming\C#\GeneticAlgorithm-Assignment\TravellingSalesmanProblem\TravellingSalesmanProblem\obj\Debug\net9.0\TravellingSalesmanProblem.pdb
+D:\Programming\C#\GeneticAlgorithm-Assignment\TravellingSalesmanProblem\TravellingSalesmanProblem\obj\Debug\net9.0\TravellingSalesmanProblem.genruntimeconfig.cache
+D:\Programming\C#\GeneticAlgorithm-Assignment\TravellingSalesmanProblem\TravellingSalesmanProblem\obj\Debug\net9.0\ref\TravellingSalesmanProblem.dll
